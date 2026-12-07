@@ -359,7 +359,27 @@ def rl_color(e, mode):
         return Color(r / 255, g / 255, b / 255)
     return CMYKColor(c, m, y, kk)
 
-def emit_pdf(elements, w_mm, h_mm, path, mode="cmyk", register=True):
+def _shift_elements(elements, off):
+    """布局坐标系以 TrimBox 原点为基准；加出血时整体平移 off（元素本就允许 -3..W+3 出血延伸）。"""
+    out = []
+    for e in elements:
+        e = dict(e)
+        t = e["t"]
+        if t == "rect":
+            e["x"] += off; e["y"] += off
+        elif t == "line":
+            e["x1"] += off; e["y1"] += off; e["x2"] += off; e["y2"] += off
+        elif t in ("text", "cbox", "qr", "stepdot"):
+            e["x"] += off; e["y"] += off
+        out.append(e)
+    return out
+
+def emit_pdf(elements, w_mm, h_mm, path, mode="cmyk", register=True, bleed_mm=0.0):
+    """bleed_mm>0 时页面 = trim + 四边 bleed，元素整体平移进出血；TrimBox 由 postprocess 回设为中央 trim 区。"""
+    if bleed_mm:
+        elements = _shift_elements(elements, bleed_mm)
+        w_mm += 2 * bleed_mm
+        h_mm += 2 * bleed_mm
     if register:
         register_fonts()
     c = rl_canvas.Canvas(str(path), pagesize=(w_mm * MMPT, h_mm * MMPT),
@@ -463,21 +483,21 @@ def main():
         ("handbook_print.pdf", None, C.BOOK_W, C.BOOK_H),
         ("card_print.pdf", None, C.CARD_W, C.CARD_H),
     ]
-    emit_pdf(letter_elements(True), C.LETTER_W, C.LETTER_H, prn / "letter_print.pdf", "cmyk")
+    emit_pdf(letter_elements(True), C.LETTER_W, C.LETTER_H, prn / "letter_print.pdf", "cmyk", bleed_mm=3)
     # 手册 16 页
     import pymupdf
     tmp_pages = []
     for p in range(1, C.BOOK_PAGES + 1):
         f = prn / f"_hb_{p:02d}.pdf"
-        emit_pdf(handbook_page_elements(p), C.BOOK_W, C.BOOK_H, f, "cmyk")
+        emit_pdf(handbook_page_elements(p), C.BOOK_W, C.BOOK_H, f, "cmyk", bleed_mm=3)
         tmp_pages.append(f)
     merge_pdf(tmp_pages, prn / "handbook_print.pdf")
     for f in tmp_pages:
         f.unlink()
     tmp2 = []
     f1 = prn / "_card_f.pdf"; f2 = prn / "_card_b.pdf"
-    emit_pdf(card_front_elements(), C.CARD_W, C.CARD_H, f1, "cmyk")
-    emit_pdf(card_back_elements(), C.CARD_W, C.CARD_H, f2, "cmyk")
+    emit_pdf(card_front_elements(), C.CARD_W, C.CARD_H, f1, "cmyk", bleed_mm=3)
+    emit_pdf(card_back_elements(), C.CARD_W, C.CARD_H, f2, "cmyk", bleed_mm=3)
     merge_pdf([f1, f2], prn / "card_print.pdf")
     f1.unlink(); f2.unlink()
 

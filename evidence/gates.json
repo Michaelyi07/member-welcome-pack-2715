@@ -1,6 +1,6 @@
 {
  "pid": 2715,
- "generated_at": "2026-12-07T13:15:47",
+ "generated_at": "2026-12-08T06:54:13",
  "python": "3.13.14",
  "pymupdf": "2.2",
  "results": [
@@ -22,7 +22,7 @@
   {
    "gate": "G4_print",
    "ok": true,
-   "detail": "letter_print.pdf: rgb_ops=0, cmyk_ops=50, raster_images=0, bleed_3mm=True, fonts_embedded=True(4 refs), output_intent=True | handbook_print.pdf: rgb_ops=0, cmyk_ops=366, raster_images=0, bleed_3mm=True, fonts_embedded=True(41 refs), output_intent=True | card_print.pdf: rgb_ops=0, cmyk_ops=64, raster_images=0, bleed_3mm=True, fonts_embedded=True(6 refs), output_intent=True | screen_rgb: letter_screen.pdf: rgb_ops=25, cmyk_ops=0, handbook_screen.pdf: rgb_ops=183, cmyk_ops=0, card_screen.pdf: rgb_ops=32, cmyk_ops=0 | prepress_pngs=19 all@300dpi=True | TAC%={'navy': 166, 'cream': 28, 'accent': 152, 'ink': 83} max<=320:True"
+   "detail": "letter_print.pdf: rgb_ops=0, cmyk_ops=50, raster_images=0, trim_equals_declared_and_bleed_3mm=True, fonts_embedded=True(4 refs), output_intent=True | handbook_print.pdf: rgb_ops=0, cmyk_ops=366, raster_images=0, trim_equals_declared_and_bleed_3mm=True, fonts_embedded=True(41 refs), output_intent=True | card_print.pdf: rgb_ops=0, cmyk_ops=64, raster_images=0, trim_equals_declared_and_bleed_3mm=True, fonts_embedded=True(6 refs), output_intent=True | screen_rgb: letter_screen.pdf: rgb_ops=25, cmyk_ops=0, handbook_screen.pdf: rgb_ops=183, cmyk_ops=0, card_screen.pdf: rgb_ops=32, cmyk_ops=0 | prepress_pngs=19 all@300dpi=True | TAC%={'navy': 166, 'cream': 28, 'accent': 152, 'ink': 83} max<=320:True"
   },
   {
    "gate": "G5_compliance",

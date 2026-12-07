@@ -159,7 +159,13 @@ def g4():
                 tbv = [float(x) for x in re.findall(r"-?[\d.]+", tb)]
                 bv = [float(x) for x in re.findall(r"-?[\d.]+", bb)]
                 bleed_mm = (bv[2] - tbv[2]) / (72 / 25.4)
-                if abs(bleed_mm - 3.0) > 0.05:
+                trim_w_mm = (tbv[2] - tbv[0]) / (72 / 25.4)
+                trim_h_mm = (tbv[3] - tbv[1]) / (72 / 25.4)
+                mb_ok = abs(page.rect.width - bv[2]) < 0.5 and abs(page.rect.height - bv[3]) < 0.5
+                # TrimBox 必须等于 spec_sheet 声明的成品尺寸；Bleed/Media=成品+四边 3mm
+                if (abs(bleed_mm - 3.0) > 0.05
+                        or abs(trim_w_mm - tw) > 0.1 or abs(trim_h_mm - th) > 0.1
+                        or not mb_ok):
                     boxes_ok = False
         fonts = []
         for page in doc:
@@ -170,7 +176,7 @@ def g4():
         ok = (n_rgb == 0 and n_cmyk_op > 0 and n_img == 0 and boxes_ok and not not_embedded and oi)
         ok_all &= ok
         det.append(f"{name}: rgb_ops={n_rgb}, cmyk_ops={n_cmyk_op}, raster_images={n_img}, "
-                   f"bleed_3mm={boxes_ok}, fonts_embedded={not not_embedded}({len(fonts)} refs), output_intent={oi}")
+                   f"trim_equals_declared_and_bleed_3mm={boxes_ok}, fonts_embedded={not not_embedded}({len(fonts)} refs), output_intent={oi}")
     # 屏幕 PDF 应为 RGB
     scr_ok, scr_det = True, []
     for name in ("letter_screen.pdf", "handbook_screen.pdf", "card_screen.pdf"):

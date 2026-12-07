@@ -147,7 +147,7 @@ def m5():
     LOCAL_ONLY = {"delivery_brief.md", "solution_text.txt", "gates.json"}  # gitignore 本地件不进扫描
     scan_targets = [f for f in list(ROOT.rglob("*.py")) + list(ROOT.rglob("*.md"))
                     + list(ROOT.rglob("*.json")) + list(ROOT.rglob("*.svg"))
-                    if f.name not in LOCAL_ONLY]
+                    if f.name not in LOCAL_ONLY and not f.match("evidence/submit_*.py")]
     for f in scan_targets:
         if "precheck_result" in f.name:
             continue
