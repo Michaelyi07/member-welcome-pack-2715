@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148mm" height="210mm" viewBox="-4 -4 156 218" font-family="Noto Sans SC">
+<rect x="-3" y="-3" width="154" height="216" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="204" width="154" height="9" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<text x="74.0" y="208.11422368" font-size="2.822" font-weight="400" fill="#1F2A44" text-anchor="middle">12</text>
+<text x="12" y="10.1695847" font-size="2.646" font-weight="500" fill="#C5CAD6" text-anchor="start">会员空间平台</text>
+<line x1="12" y1="10.2" x2="136" y2="10.2" stroke="#C5CAD6" stroke-width="0.3"/>
+<text x="14" y="38.6783388" font-size="10.583" font-weight="700" fill="#E4572E" text-anchor="start">06</text>
+<text x="14" y="46.628447359999996" font-size="5.644" font-weight="700" fill="#1F2A44" text-anchor="start">管家能帮你做什么</text>
+<line x1="14" y1="45.5" x2="134" y2="45.5" stroke="#1F2A44" stroke-width="0.6"/>
+<text x="14" y="57.03741858" font-size="3.704" font-weight="500" fill="#1F2A44" text-anchor="start">每位会员企业都有一位专属管家。管家不是客服，是您的资源对接搭档。</text>
+<rect x="14" y="63.2" width="120" height="10" rx="0.0" fill="#FAF0EC" stroke="none" stroke-width="0.0"/>
+<line x1="14" y1="73.2" x2="134" y2="73.2" stroke="#C5CAD6" stroke-width="0.3"/>
+<text x="17" y="69.00350164000001" font-size="3.175" font-weight="700" fill="#1F2A44" text-anchor="start">入驻引导</text>
+<text x="57" y="69.00350164000001" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">带您走完入驻流程，熟悉空间与会员端</text>
+<line x1="14" y1="83.2" x2="134" y2="83.2" stroke="#C5CAD6" stroke-width="0.3"/>
+<text x="17" y="79.00350164000001" font-size="3.175" font-weight="700" fill="#1F2A44" text-anchor="start">需求梳理</text>
+<text x="57" y="79.00350164000001" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">把模糊的想法整理成清晰的对接需求</text>
+<rect x="14" y="83.2" width="120" height="10" rx="0.0" fill="#FAF0EC" stroke="none" stroke-width="0.0"/>
+<line x1="14" y1="93.2" x2="134" y2="93.2" stroke="#C5CAD6" stroke-width="0.3"/>
+<text x="17" y="89.00350164000001" font-size="3.175" font-weight="700" fill="#1F2A44" text-anchor="start">对接引荐</text>
+<text x="57" y="89.00350164000001" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">在会员网络中为您找到对的人</text>
+<line x1="14" y1="103.2" x2="134" y2="103.2" stroke="#C5CAD6" stroke-width="0.3"/>
+<text x="17" y="99.00350164000001" font-size="3.175" font-weight="700" fill="#1F2A44" text-anchor="start">活动推荐</text>
+<text x="57" y="99.00350164000001" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">按您的业务节奏推荐合适的活动</text>
+<rect x="14" y="103.2" width="120" height="10" rx="0.0" fill="#FAF0EC" stroke="none" stroke-width="0.0"/>
+<line x1="14" y1="113.2" x2="134" y2="113.2" stroke="#C5CAD6" stroke-width="0.3"/>
+<text x="17" y="109.00350164000001" font-size="3.175" font-weight="700" fill="#1F2A44" text-anchor="start">权益答疑</text>
+<text x="57" y="109.00350164000001" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="start">随时解答权益细则与使用方式</text>
+</svg>

@@ -1,0 +1,33 @@
+{
+ "pid": 2715,
+ "generated_at": "2026-12-07T13:15:47",
+ "python": "3.13.14",
+ "pymupdf": "2.2",
+ "results": [
+  {
+   "gate": "G1_letter",
+   "ok": true,
+   "detail": "salutation_variable=True; sample_filled=True; body_cjk_chars=334 in 300..400=True; closing='会员空间平台运营团队' verbatim=True; letter_contact_hits=0=True; no_person_name_in_closing=True"
+  },
+  {
+   "gate": "G2_handbook",
+   "ok": true,
+   "detail": "pages=16 (12..16:True, %4==0:True); chapters==8:True; titles_verbatim_in_pdf_order=True; benefits_table(权益项/使用方式)=True; price_hits=0"
+  },
+  {
+   "gate": "G3_card",
+   "ok": true,
+   "detail": "guide_actions==6:6/6 verbatim; checkbox_elements=6; qr_placeholder=True; steps==3:3/3"
+  },
+  {
+   "gate": "G4_print",
+   "ok": true,
+   "detail": "letter_print.pdf: rgb_ops=0, cmyk_ops=50, raster_images=0, bleed_3mm=True, fonts_embedded=True(4 refs), output_intent=True | handbook_print.pdf: rgb_ops=0, cmyk_ops=366, raster_images=0, bleed_3mm=True, fonts_embedded=True(41 refs), output_intent=True | card_print.pdf: rgb_ops=0, cmyk_ops=64, raster_images=0, bleed_3mm=True, fonts_embedded=True(6 refs), output_intent=True | screen_rgb: letter_screen.pdf: rgb_ops=25, cmyk_ops=0, handbook_screen.pdf: rgb_ops=183, cmyk_ops=0, card_screen.pdf: rgb_ops=32, cmyk_ops=0 | prepress_pngs=19 all@300dpi=True | TAC%={'navy': 166, 'cream': 28, 'accent': 152, 'ink': 83} max<=320:True"
+  },
+  {
+   "gate": "G5_compliance",
+   "ok": true,
+   "detail": "price_hits=0; contact_hits=0; brand_hits=0; client_name_leak=0"
+  }
+ ]
+}

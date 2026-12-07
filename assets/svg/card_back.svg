@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105mm" height="148mm" viewBox="-4 -4 113 156" font-family="Noto Sans SC">
+<rect x="-3" y="-3" width="111" height="154" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="-3" width="111" height="17" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<text x="10" y="11.348140619999999" font-size="3.351" font-weight="500" fill="#FFFFFF" text-anchor="start">会员空间平台 · 会员端</text>
+<text x="95" y="10.7695847" font-size="2.646" font-weight="400" fill="#E8DCC8" text-anchor="end">背面</text>
+<rect x="32.5" y="22" width="40" height="40" fill="none" stroke="#1F2A44" stroke-width="0.6" stroke-dasharray="3,2"/>
+<rect x="34.5" y="24" width="8" height="8" fill="none" stroke="#C5CAD6" stroke-width="0.5"/>
+<rect x="62.5" y="24" width="8" height="8" fill="none" stroke="#C5CAD6" stroke-width="0.5"/>
+<rect x="34.5" y="52" width="8" height="8" fill="none" stroke="#C5CAD6" stroke-width="0.5"/>
+<text x="52.5" y="44.0" font-size="9" font-weight="500" fill="#C5CAD6" text-anchor="middle">二维码占位</text>
+<text x="52.5" y="67.95886266" font-size="2.999" font-weight="500" fill="#E4572E" text-anchor="middle">二维码占位 · 会员端入口（上线后替换）</text>
+<line x1="14" y1="72" x2="91" y2="72" stroke="#C5CAD6" stroke-width="0.4"/>
+<text x="52.5" y="83.18205756" font-size="3.881" font-weight="700" fill="#1F2A44" text-anchor="middle">使用三步</text>
+<circle cx="16" cy="90.2" r="3.4" fill="#E4572E"/>
+<text x="16" y="91.6" font-size="7" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="27" y="92.43741858" font-size="3.704" font-weight="400" fill="#2B2B2B" text-anchor="start">扫码进入会员端</text>
+<circle cx="16" cy="103.2" r="3.4" fill="#E4572E"/>
+<text x="16" y="104.6" font-size="7" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="27" y="105.43741858" font-size="3.704" font-weight="400" fill="#2B2B2B" text-anchor="start">激活会员账号</text>
+<circle cx="16" cy="116.2" r="3.4" fill="#E4572E"/>
+<text x="16" y="117.6" font-size="7" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="27" y="118.43741858" font-size="3.704" font-weight="400" fill="#2B2B2B" text-anchor="start">探索权益与活动</text>
+<rect x="-3" y="136" width="111" height="15" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<text x="10" y="143.51422368" font-size="2.822" font-weight="400" fill="#1F2A44" text-anchor="start">入驻 30 天行动清单见卡片正面</text>
+</svg>

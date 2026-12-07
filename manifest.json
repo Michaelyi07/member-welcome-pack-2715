@@ -1,0 +1,60 @@
+{
+ "order_scope": "新会员欢迎包印刷品：A4 欢迎信（称呼合并变量、正文 300-400 汉字、落款无人名联系方式）、A5 骑马钉 16 页会员权益手册（8 章、无价格权益表）、A6 双面首月指引卡（正面 6 项可打勾、背面二维码占位+使用三步）；印刷版 PDF（DeviceCMYK、3mm 出血、300dpi 证据）与屏幕版 PDF（sRGB）",
+ "palette": {
+  "primary": "#1F2A44",
+  "secondary": "#E8DCC8",
+  "accent": "#E4572E",
+  "body_ink": "#2B2B2B",
+  "tac_max_percent": 166,
+  "tac_limit_percent": 320,
+  "output_intent": "GTS_PDFX / US Web Coated (SWOP) CMYK"
+ },
+ "font": {
+  "family": "Noto Sans SC",
+  "license": "SIL Open Font License 1.1 (commercial use allowed)",
+  "files": ["assets/fonts/NotoSansSC-400.ttf", "assets/fonts/NotoSansSC-500.ttf", "assets/fonts/NotoSansSC-700.ttf"]
+ },
+ "letter": {
+  "template_svg": "assets/svg/letter_template.svg",
+  "sample_svg": "assets/svg/letter_sample_filled.svg",
+  "print_pdf": "assets/print/letter_print.pdf",
+  "screen_pdf": "assets/screen/letter_screen.pdf",
+  "trim_mm": [210, 297],
+  "bleed_mm": 3,
+  "paper": "A4 80g 胶版纸",
+  "variables": ["{{company_name}}", "{{member_name}}", "{{send_date}}"],
+  "closing": "会员空间平台运营团队",
+  "body_cjk_chars": 334
+ },
+ "handbook": {
+  "pages_svg": "assets/svg/handbook_p01.svg .. assets/svg/handbook_p16.svg",
+  "print_pdf": "assets/print/handbook_print.pdf",
+  "screen_pdf": "assets/screen/handbook_screen.pdf",
+  "pages": 16,
+  "trim_mm": [148, 210],
+  "bleed_mm": 3,
+  "paper": "A5 128g 铜版纸",
+  "binding": "骑马钉 16P",
+  "chapters": ["平台介绍", "会员权益一览", "空间服务说明", "活动体系", "资源对接怎么用", "管家能帮你做什么", "常见问题", "隐私与数据说明摘要"],
+  "benefits_table_columns": ["权益项", "使用方式"]
+ },
+ "card": {
+  "front_svg": "assets/svg/card_front.svg",
+  "back_svg": "assets/svg/card_back.svg",
+  "print_pdf": "assets/print/card_print.pdf",
+  "screen_pdf": "assets/screen/card_screen.pdf",
+  "trim_mm": [105, 148],
+  "bleed_mm": 3,
+  "paper": "A6 300g 铜版纸",
+  "front_actions": 6,
+  "back_steps": 3,
+  "qr_placeholder": true
+ },
+ "prepress": {
+  "screenshots_300dpi": 19,
+  "report_pdf": "assets/prepress/prepress_report.pdf"
+ },
+ "tools": ["tools/content.py", "tools/build_all.py", "tools/make_prepress_report.py", "tools/verify_gates.py", "tools/check_manifest.py"],
+ "docs": ["README.md", "docs/spec_sheet.md", "verification_log.md", "evidence/gates.json"],
+ "fictional_disclaimer": "本物料全部内容为虚构示例，仅用于设计与印刷验证，不含任何真实企业、人物或联系信息。"
+}

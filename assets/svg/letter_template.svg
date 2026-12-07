@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="-4 -4 218 305" font-family="Noto Sans SC">
+<rect x="-3" y="-3" width="216" height="303" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="-3" width="216" height="33" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="27" width="216" height="1.2" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="20.0" y="17.51772532" font-size="5.997" font-weight="700" fill="#FFFFFF" text-anchor="start">会员空间平台</text>
+<text x="20.0" y="24.74814062" font-size="3.351" font-weight="500" fill="#E8DCC8" text-anchor="start">新会员欢迎包 · 欢迎信</text>
+<text x="190.0" y="19.6695847" font-size="2.646" font-weight="400" fill="#E8DCC8" text-anchor="end">MEMBERSHIP SPACE PLATFORM</text>
+<text x="190.0" y="44.60350164" font-size="3.175" font-weight="400" fill="#2B2B2B" text-anchor="end">{{send_date}}（发信日期，占位）</text>
+<text x="20.0" y="61.6159745" font-size="4.410" font-weight="700" fill="#1F2A44" text-anchor="start">尊敬的 {{company_name}} {{member_name}}：</text>
+<text x="20.0" y="71.18205756" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">欢迎您正式加入会员空间平台！从今天起，您与您的企业将在这里连接同行、伙伴与真实的机会，我</text>
+<text x="20.0" y="77.88205756" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">们很高兴与您一起开启这段旅程。</text>
+<text x="20.0" y="87.78205756000001" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">会员空间平台以产业资源连接为核心。您可以随时完善企业档案，让合适的伙伴更快找到您；对照会</text>
+<text x="20.0" y="94.48205756000002" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">员权益一览，按需使用空间服务；在公开活动、会员专享活动与闭门会中，选择适合自己的参与节奏</text>
+<text x="20.0" y="101.18205756000002" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">；也可以随时提交对接需求，由专属管家为您牵线，把每一次资源对接从「认识人」推进到「办成事</text>
+<text x="20.0" y="107.88205756000002" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">」。</text>
+<text x="20.0" y="117.78205756000003" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">接下来的三步，建议您这样开始：第一步，完善企业档案，让平台更懂您的需求；第二步，参加第一</text>
+<text x="20.0" y="124.48205756000003" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">场活动，现场认识几位同行伙伴；第三步，提交第一个对接需求，由管家带着明确的目标为您对接。</text>
+<text x="20.0" y="134.38205756000002" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">入驻首月如有任何疑问，请翻开随信附上的《会员权益手册》，并使用首月指引卡逐项完成行动清单</text>
+<text x="20.0" y="141.08205756" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">；您的专属管家也会在三个工作日内与您当面沟通。期待与您一起，把每一次见面都变成一次有价值</text>
+<text x="20.0" y="147.78205756" font-size="3.881" font-weight="400" fill="#2B2B2B" text-anchor="start">的连接。</text>
+<rect x="20.0" y="156.49999999999997" width="170" height="0.5" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<text x="20.0" y="165.10350163999996" font-size="3.175" font-weight="500" fill="#1F2A44" text-anchor="start">备查：《会员权益手册》A5 · 首月指引卡 A6（随信附上）</text>
+<text x="190.0" y="245.32669654" font-size="4.057" font-weight="700" fill="#1F2A44" text-anchor="end">会员空间平台运营团队</text>
+<text x="190.0" y="251.74814062" font-size="3.351" font-weight="400" fill="#2B2B2B" text-anchor="end">即日</text>
+<rect x="-3" y="283" width="216" height="17" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<line x1="20.0" y1="283" x2="190.0" y2="283" stroke="#C5CAD6" stroke-width="0.3"/>
+<text x="20.0" y="289.9695847" font-size="2.646" font-weight="400" fill="#1F2A44" text-anchor="start">会员空间平台 · 新会员欢迎包印刷品 · A4 80g 胶版纸 · CMYK / 3mm 出血 / 300dpi</text>
+</svg>

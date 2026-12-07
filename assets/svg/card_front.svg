@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105mm" height="148mm" viewBox="-4 -4 113 156" font-family="Noto Sans SC">
+<rect x="-3" y="-3" width="111" height="154" rx="0.0" fill="#FFFFFF" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="-3" width="111" height="36" rx="0.0" fill="#1F2A44" stroke="none" stroke-width="0.0"/>
+<rect x="-3" y="33" width="111" height="1.4" rx="0.0" fill="#E4572E" stroke="none" stroke-width="0.0"/>
+<text x="10" y="13.892779599999999" font-size="3.528" font-weight="500" fill="#E8DCC8" text-anchor="start">会员空间平台</text>
+<text x="10" y="29.77308634" font-size="5.821" font-weight="700" fill="#FFFFFF" text-anchor="start">入驻 30 天行动清单</text>
+<text x="95" y="13.1695847" font-size="2.646" font-weight="400" fill="#E8DCC8" text-anchor="end">首月指引卡 · 正面</text>
+<rect x="10" y="42.0" width="5.2" height="5.2" rx="1" fill="none" stroke="#1F2A44" stroke-width="0.5"/>
+<text x="20" y="46.28205756" font-size="3.881" font-weight="500" fill="#2B2B2B" text-anchor="start">1. 完善企业档案</text>
+<line x1="10" y1="53.0" x2="95" y2="53.0" stroke="#F3EFE4" stroke-width="0.5"/>
+<rect x="10" y="57.2" width="5.2" height="5.2" rx="1" fill="none" stroke="#1F2A44" stroke-width="0.5"/>
+<text x="20" y="61.48205756" font-size="3.881" font-weight="500" fill="#2B2B2B" text-anchor="start">2. 参加第一场活动</text>
+<line x1="10" y1="68.2" x2="95" y2="68.2" stroke="#F3EFE4" stroke-width="0.5"/>
+<rect x="10" y="72.4" width="5.2" height="5.2" rx="1" fill="none" stroke="#1F2A44" stroke-width="0.5"/>
+<text x="20" y="76.68205756" font-size="3.881" font-weight="500" fill="#2B2B2B" text-anchor="start">3. 提交第一个对接需求</text>
+<line x1="10" y1="83.4" x2="95" y2="83.4" stroke="#F3EFE4" stroke-width="0.5"/>
+<rect x="10" y="87.6" width="5.2" height="5.2" rx="1" fill="none" stroke="#1F2A44" stroke-width="0.5"/>
+<text x="20" y="91.88205755999999" font-size="3.881" font-weight="500" fill="#2B2B2B" text-anchor="start">4. 认识你的专属管家</text>
+<line x1="10" y1="98.6" x2="95" y2="98.6" stroke="#F3EFE4" stroke-width="0.5"/>
+<rect x="10" y="102.8" width="5.2" height="5.2" rx="1" fill="none" stroke="#1F2A44" stroke-width="0.5"/>
+<text x="20" y="107.08205756" font-size="3.881" font-weight="500" fill="#2B2B2B" text-anchor="start">5. 登录会员端小程序</text>
+<line x1="10" y1="113.8" x2="95" y2="113.8" stroke="#F3EFE4" stroke-width="0.5"/>
+<rect x="10" y="118.0" width="5.2" height="5.2" rx="1" fill="none" stroke="#1F2A44" stroke-width="0.5"/>
+<text x="20" y="122.28205756" font-size="3.881" font-weight="500" fill="#2B2B2B" text-anchor="start">6. 核销首项会员权益</text>
+<rect x="-3" y="140" width="111" height="11" rx="0.0" fill="#F3EFE4" stroke="none" stroke-width="0.0"/>
+<text x="10" y="146.71422368" font-size="2.822" font-weight="400" fill="#1F2A44" text-anchor="start">完成一项勾一项 · 全部完成后向管家领取入驻纪念徽章</text>
+</svg>
